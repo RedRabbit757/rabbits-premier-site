@@ -21,8 +21,8 @@ HOME_SCRIPTS = """<script>
 # scroll-cinematic.js (which waits for DOMContentLoaded, then reads window.Lenis) and site.js behave as before.
 
 PAGES = [
-    ("index.html", "Rabbit's Premier Property Care | Virginia Beach, VA Lawn Care",
-     "Owner-operated lawn care, lighting & pressure washing in Portsmouth, Norfolk, Chesapeake, Virginia Beach, and Suffolk, VA. Lawn visits from $75. Free estimates.",
+    ("index.html", "Rabbit's Premier Property Care | Virginia Beach Lawn Care",
+     "Owner-operated lawn care, lighting & pressure washing in Portsmouth, Norfolk, Chesapeake, Virginia Beach & Suffolk, VA. Lawn visits from $75. Free estimates.",
      '<link rel="preload" as="image" href="frames/mascot/frame_0001.jpg" />\n' + BUSINESS_LD, HOME_SCRIPTS, True),
     ("services.html", "Services & Pricing | Rabbit's Premier Property Care",
      "Residential prices for lawn care, lighting, pressure washing, painting, and drywall in Portsmouth, Norfolk, Chesapeake, Virginia Beach, and Suffolk, VA.",
@@ -40,13 +40,13 @@ PAGES = [
      "Lawn care costs $75 per visit for most average properties at Rabbit's Premier Property Care in Virginia Beach, VA. Pruning, leaf cleanup, and mulch prices.",
      "", None, True),
     ("lighting-cost.html", "Christmas Light Installation Cost in Hampton Roads, VA",
-     "Christmas light installation costs $2.83 per linear foot (first story) at Rabbit's Premier Property Care; removal is 75% of labor. Examples and an estimator.",
+     "Christmas light installation costs $2.83 per linear foot (first story) at Rabbit's Premier Property Care; removal is 75% of labor. Examples and estimator.",
      "", None, True),
     ("pressure-washing-cost.html", "Pressure Washing Cost in Hampton Roads, VA",
-     "Pressure washing costs $0.40 per sq. ft. for concrete at Rabbit's Premier Property Care; house soft wash from $300, $200 visit minimum. Worked examples and an estimator.",
+     "Pressure washing costs $0.40 per sq. ft. for concrete at Rabbit's Premier Property Care; house soft wash from $300, $200 visit minimum. Examples and an estimator.",
      "", None, True),
     ("quote.html", "Request a Free Quote | Rabbit's Premier Property Care",
-     "Request a free estimate for lawn care, lighting, pressure washing, painting, drywall, or hardscaping. Commercial properties receive an on-site assessment and custom quote.",
+     "Request a free estimate for lawn care, lighting, pressure washing, painting, drywall, or hardscaping. Commercial properties get an on-site assessment and quote.",
      "", None, False),
 ]
 

@@ -146,7 +146,7 @@ h2.title em { font-style: italic; color: var(--forest-600); font-weight: 500; }
   padding: 26px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 10px;
 }
 .card .icon { width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; background: var(--forest-800); color: var(--gold-soft); }
-.card h3 { font-family: var(--display); font-size: 1.35rem; font-weight: 600; line-height: 1.2; }
+.card h3, .card h2 { font-family: var(--display); font-size: 1.35rem; font-weight: 600; line-height: 1.2; }
 .card p { color: var(--muted); font-size: 0.98rem; }
 .card .from { margin-top: auto; padding-top: 12px; border-top: 1px dashed var(--line); font-weight: 700; color: var(--forest-700); }
 .card .from small { display: block; font-weight: 500; color: var(--muted); font-size: 0.82rem; }
@@ -303,7 +303,7 @@ fieldset.field { border: 0; }
 .site-footer .cols { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 28px; }
 @media (max-width: 860px) { .site-footer .cols { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 520px) { .site-footer .cols { grid-template-columns: 1fr; } }
-.site-footer h3 { color: var(--gold-soft); font-size: 0.78rem; letter-spacing: 0.22em; text-transform: uppercase; margin-bottom: 12px; }
+.site-footer h3, .site-footer .foot-h { font-weight: 700; color: var(--gold-soft); font-size: 0.78rem; letter-spacing: 0.22em; text-transform: uppercase; margin-bottom: 12px; }
 .site-footer a { color: rgba(247,242,230,0.85); text-decoration: none; }
 .site-footer a:hover { color: var(--cream); text-decoration: underline; }
 .site-footer ul { list-style: none; display: grid; gap: 6px; }
