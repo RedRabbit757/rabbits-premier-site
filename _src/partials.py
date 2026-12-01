@@ -122,7 +122,7 @@ def footer(scripts='<script src="site.js"></script>'):
       </div>
     </div>
     <div class="legal">
-      <span>© 2026 Rabbit's Premier Property Care. Published prices are for residential work.</span>
+      <span>© 2026 Rabbit's Premier Property Care LLC. Published prices are for residential work.</span>
       <span>Work is performed on-site at your property.</span>
     </div>
   </div>
@@ -166,6 +166,7 @@ _LD = {
                         "Painting", "Drywall repair", "Hardscaping"]},
         {"@type": "HomeAndConstructionBusiness", "@id": _BIZ,
          "name": "Rabbit's Premier Property Care",
+         "legalName": "Rabbit's Premier Property Care LLC",
          "alternateName": "Rabbit's Lawn & Garden Care",
          "url": _SITE,
          "logo": {"@type": "ImageObject", "url": _SITE + "img/crest.png", "width": 1024, "height": 993},

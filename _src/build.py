@@ -9,7 +9,7 @@ from partials import head, header, footer, page_url, CONTACT_STRIP, BUSINESS_LD,
 HOME_SCRIPTS = """<script>
   window.SCRUB_SECTIONS = [
     { section: "#hero", frameCount: 120, bg: "#2a2017", focusX: 0.5,
-      framePath: (i) => `frames/mascot/frame_${String(i).padStart(4, "0")}.jpg` },
+      framePath: (i) => `frames/mascot/frame_${String(i).padStart(4, "0")}.webp` },
     { section: "#work-reel", frameCount: 96, bg: "#0b1a12", lazy: true,
       framePath: (i) => `frames/work/frame_${String(i).padStart(4, "0")}.jpg` }
   ];
@@ -23,7 +23,7 @@ HOME_SCRIPTS = """<script>
 PAGES = [
     ("index.html", "Rabbit's Premier Property Care | Virginia Beach Lawn Care",
      "Owner-operated lawn care, lighting & pressure washing in Portsmouth, Norfolk, Chesapeake, Virginia Beach & Suffolk, VA. Lawn visits from $75. Free estimates.",
-     '<link rel="preload" as="image" href="frames/mascot/frame_0001.jpg" />\n' + BUSINESS_LD, HOME_SCRIPTS, True),
+     '<link rel="preload" as="image" type="image/webp" href="frames/mascot/frame_0001.webp" />\n' + BUSINESS_LD, HOME_SCRIPTS, True),
     ("services.html", "Services & Pricing | Rabbit's Premier Property Care",
      "Residential prices for lawn care, lighting, pressure washing, painting, and drywall in Portsmouth, Norfolk, Chesapeake, Virginia Beach, and Suffolk, VA.",
      "", None, True),
@@ -132,6 +132,10 @@ def page_ld(fname, title, desc):
                "breadcrumb": {"@id": url + "#breadcrumb"}}
     if modified:
         webpage["dateModified"] = modified
+    if fname in PRICE_PAGES:
+        # The owner sets every published price; the same line is printed under the page's opening paragraph.
+        webpage["author"] = {"@type": "Person", "@id": _SITE + "#owner", "name": "Billy C. Hernandez",
+                             "jobTitle": "Owner and Operator", "url": _SITE + "about.html"}
     graph = [
         {"@type": "BreadcrumbList", "@id": url + "#breadcrumb", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": _SITE},
@@ -173,3 +177,8 @@ with open(os.path.join(HERE, "llms.txt"), encoding="utf-8") as src, \
         open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8", newline="\n") as dst:
     dst.write(src.read())
 print("wrote llms.txt")
+
+# llms-full.txt: the full visible text of every page in one plain-text file (GEO audit 2026-12-01).
+from llms_full import write_llms_full
+write_llms_full(HERE, ROOT, [(p[0], p[1], page_url(p[0])) for p in PAGES])
+print("wrote llms-full.txt")

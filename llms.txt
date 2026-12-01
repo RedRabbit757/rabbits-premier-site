@@ -2,6 +2,7 @@
 
 > Owner-operated residential property care in Hampton Roads, Virginia (Portsmouth, Norfolk, Chesapeake, Virginia Beach, Suffolk), run by Billy C. Hernandez. Lawn care and yard cleanup, seasonal and decorative lighting installation, pressure washing, painting, drywall repair, and hardscaping by estimate. Every residential price is published with its units and minimums. Insured. Free estimates. Formerly Rabbit's Lawn & Garden Care.
 
+- Legal name: Rabbit's Premier Property Care LLC
 - Phone (call or text): 757-765-8212
 - Email: rabbits.premier@gmail.com
 - Google Business Profile: https://www.google.com/maps?cid=5067193554226828321
@@ -31,3 +32,7 @@
 - [Service Areas](https://rabbits-premier.com/service-areas.html): the five cities served
 - [Policies](https://rabbits-premier.com/policies.html): deposits (25% on jobs over $1,000), cancellation (48 hours' notice), satisfaction promise
 - [Request a Free Quote](https://rabbits-premier.com/quote.html)
+
+## Optional
+
+- [Full text of every page](https://rabbits-premier.com/llms-full.txt)
