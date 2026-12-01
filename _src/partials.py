@@ -31,12 +31,16 @@ def head(title, description, extra="", fname="index.html"):
   <meta property="og:title" content="{title}" />
   <meta property="og:description" content="{description}" />
   <meta property="og:image" content="{SITE}/img/crest.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{title}" />
+  <meta name="twitter:description" content="{description}" />
+  <meta name="twitter:image" content="{SITE}/img/crest.png" />
   <link rel="icon" type="image/png" href="img/favicon-64.png" />
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=2026-11-10" />
+  <link rel="stylesheet" href="styles.css?v=2026-12-01" />
 {extra}</head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -185,7 +189,7 @@ _LD = {
                                                       "Saturday", "Sunday"],
                                         "opens": "06:00", "closes": "18:00"}],
          "areaServed": [_city(c) for c in ("Portsmouth", "Norfolk", "Chesapeake", "Virginia Beach", "Suffolk")],
-         "priceRange": "Lawn visits from $75; published residential rates",
+         "priceRange": "$$",
          "paymentAccepted": "Cash, Cash App, Venmo, PayPal, Credit Card, Check",
          "currenciesAccepted": "USD",
          "hasOfferCatalog": {
