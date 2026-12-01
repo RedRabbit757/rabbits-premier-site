@@ -119,6 +119,11 @@ def footer(scripts='<script src="site.js"></script>'):
           <li><a href="quote.html">Request a Quote</a></li>
           <li><a href="quote.html?type=commercial">Commercial quotes</a></li>
         </ul>
+        <p class="foot-h" style="margin-top:18px">Find us on</p>
+        <ul>
+          <li><a href="https://www.google.com/maps?cid=5067193554226828321" rel="noopener">Google Maps</a></li>
+          <li><a href="https://www.yelp.com/biz/rabbits-premier-property-care-virginia-beach-3" rel="noopener">Yelp</a></li>
+        </ul>
       </div>
     </div>
     <div class="legal">
@@ -184,7 +189,8 @@ _LD = {
                      "addressCountry": "US"},
          # Google Business Profile (the King's share link 2026-11-24, resolved to its stable cid address).
          "hasMap": "https://www.google.com/maps?cid=5067193554226828321",
-         "sameAs": ["https://www.google.com/maps?cid=5067193554226828321"],
+         "sameAs": ["https://www.google.com/maps?cid=5067193554226828321",
+                    "https://www.yelp.com/biz/rabbits-premier-property-care-virginia-beach-3"],
          "openingHoursSpecification": [{"@type": "OpeningHoursSpecification",
                                         "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday",
                                                       "Saturday", "Sunday"],
