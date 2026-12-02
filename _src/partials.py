@@ -175,7 +175,7 @@ _LD = {
          "legalName": "Rabbit's Premier Property Care LLC",
          "alternateName": "Rabbit's Lawn & Garden Care",
          "url": _SITE,
-         "logo": {"@type": "ImageObject", "url": _SITE + "img/crest.png", "width": 1024, "height": 993},
+         "logo": {"@type": "ImageObject", "url": _SITE + "img/crest.png", "width": 640, "height": 630},
          "image": [_SITE + "img/crest.png", _SITE + "img/work/P12-1000004078.jpg",
                    _SITE + "img/work/P11-1000004094.jpg", _SITE + "img/work/P2-1000002238.jpg"],
          "description": ("Owner-operated residential property care in Portsmouth, Norfolk, Chesapeake, Virginia Beach, and "
@@ -188,6 +188,8 @@ _LD = {
          "address": {"@type": "PostalAddress", "streetAddress": "900 Commonwealth Pl, Suite 200",
                      "addressLocality": "Virginia Beach", "addressRegion": "VA", "postalCode": "23464",
                      "addressCountry": "US"},
+         # Coordinates read from the business's own Google Maps listing on 2026-12-01 (not estimated).
+         "geo": {"@type": "GeoCoordinates", "latitude": 36.8096661, "longitude": -76.2042084},
          # Google Business Profile (the King's share link 2026-11-24, resolved to its stable cid address).
          "hasMap": "https://www.google.com/maps?cid=5067193554226828321",
          "sameAs": ["https://www.google.com/maps?cid=5067193554226828321",
