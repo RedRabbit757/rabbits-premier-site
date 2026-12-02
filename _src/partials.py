@@ -123,6 +123,7 @@ def footer(scripts='<script src="site.js"></script>'):
         <ul>
           <li><a href="https://www.google.com/maps?cid=5067193554226828321" rel="noopener">Google Maps</a></li>
           <li><a href="https://www.yelp.com/biz/rabbits-premier-property-care-virginia-beach-3" rel="noopener">Yelp</a></li>
+          <li><a href="https://www.homeadvisor.com/rated.RabbitsPremierProperty.163709618.html" rel="noopener">HomeAdvisor (Angi)</a></li>
         </ul>
       </div>
     </div>
@@ -190,7 +191,8 @@ _LD = {
          # Google Business Profile (the King's share link 2026-11-24, resolved to its stable cid address).
          "hasMap": "https://www.google.com/maps?cid=5067193554226828321",
          "sameAs": ["https://www.google.com/maps?cid=5067193554226828321",
-                    "https://www.yelp.com/biz/rabbits-premier-property-care-virginia-beach-3"],
+                    "https://www.yelp.com/biz/rabbits-premier-property-care-virginia-beach-3",
+                    "https://www.homeadvisor.com/rated.RabbitsPremierProperty.163709618.html"],
          "openingHoursSpecification": [{"@type": "OpeningHoursSpecification",
                                         "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday",
                                                       "Saturday", "Sunday"],
