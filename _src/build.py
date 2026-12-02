@@ -28,7 +28,7 @@ PAGES = [
      "Residential prices for lawn care, lighting, pressure washing, painting, and drywall in Portsmouth, Norfolk, Chesapeake, Virginia Beach, and Suffolk, VA.",
      "", None, True),
     ("about.html", "About | Rabbit's Premier Property Care",
-     "Rabbit's Premier Property Care is owned and operated by Billy C. Hernandez, serving homeowners in five Virginia cities with clear, published pricing.",
+     "Rabbit's Premier Property Care is owned and operated by Bill C. Hernandez, serving homeowners in five Virginia cities with clear, published pricing.",
      "", None, True),
     ("service-areas.html", "Service Areas | Rabbit's Premier Property Care",
      "Rabbit's Premier Property Care serves Portsmouth, Norfolk, Chesapeake, Virginia Beach, and Suffolk, Virginia.",
@@ -134,7 +134,7 @@ def page_ld(fname, title, desc):
         webpage["dateModified"] = modified
     if fname in PRICE_PAGES:
         # The owner sets every published price; the same line is printed under the page's opening paragraph.
-        webpage["author"] = {"@type": "Person", "@id": _SITE + "#owner", "name": "Billy C. Hernandez",
+        webpage["author"] = {"@type": "Person", "@id": _SITE + "#owner", "name": "Bill C. Hernandez",
                              "jobTitle": "Owner and Operator", "url": _SITE + "about.html"}
     graph = [
         {"@type": "BreadcrumbList", "@id": url + "#breadcrumb", "itemListElement": [

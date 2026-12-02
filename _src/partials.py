@@ -70,7 +70,7 @@ CONTACT_STRIP = """<section class="contact-strip" aria-labelledby="contact-title
     <div>
       <p class="eyebrow" style="color:var(--gold-soft)">Free estimates</p>
       <h2 id="contact-title">Let's get your property <em>looking its best.</em></h2>
-      <p>Call, text, or email Billy for a free estimate. Open every day, 6 a.m.–6 p.m. Eastern.</p>
+      <p>Call, text, or email Bill for a free estimate. Open every day, 6 a.m.–6 p.m. Eastern.</p>
     </div>
     <div class="contact-actions">
       <a class="big" href="tel:+17577658212"><span><small>Call</small>757-765-8212</span><span aria-hidden="true">→</span></a>
@@ -93,7 +93,7 @@ def footer(scripts='<script src="site.js"></script>'):
       <div>
         <p class="foot-h">Contact</p>
         <ul>
-          <li>Owner: Billy C. Hernandez</li>
+          <li>Owner: Bill C. Hernandez</li>
           <li><a href="tel:+17577658212">Call or text: 757-765-8212</a></li>
           <li><a href="mailto:rabbits.premier@gmail.com">rabbits.premier@gmail.com</a></li>
           <li>900 Commonwealth Pl, Suite 200<br />Virginia Beach, VA 23464</li>
@@ -166,7 +166,7 @@ _LD = {
     "@graph": [
         {"@type": "WebSite", "@id": _SITE + "#website", "url": _SITE, "name": "Rabbit's Premier Property Care",
          "inLanguage": "en-US", "publisher": {"@id": _BIZ}},
-        {"@type": "Person", "@id": _SITE + "#owner", "name": "Billy C. Hernandez", "jobTitle": "Owner and Operator",
+        {"@type": "Person", "@id": _SITE + "#owner", "name": "Bill C. Hernandez", "jobTitle": "Owner and Operator",
          "url": _SITE + "about.html", "worksFor": {"@id": _BIZ},
          "knowsAbout": ["Lawn care", "Yard cleanup", "Seasonal and decorative lighting installation", "Pressure washing",
                         "Painting", "Drywall repair", "Hardscaping"]},
